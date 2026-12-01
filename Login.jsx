@@ -11,6 +11,7 @@ function Login({ onLogin, goToRegister, users }) {
     
     if(user){
       onLogin(user.fullName);
+      
     } else {
       setError("Invalid Email or Password");
     }
