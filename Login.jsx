@@ -4,7 +4,6 @@ import './Login.css';
 function Login({ onLogin, goToRegister, users }) {
 
   const [form, setForm] = useState({ email: '', password: '' });
-  
   const [error, setError] = useState("");
 
   const handleLogin = () => {
