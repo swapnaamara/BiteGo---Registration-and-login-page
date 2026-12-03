@@ -18,7 +18,6 @@ function Register({ onRegister, goToLogin }) {
   }
 
   return (
-    
     <div className="auth-wrapper">
       <h1 className="app-name">BiteGo 🚀</h1>
       <div className="auth-box">
