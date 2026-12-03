@@ -6,6 +6,7 @@ function Register({ onRegister, goToLogin }) {
   const [errors, setErrors] = useState({});
 
   const handleSubmit = () => {
+    
     let tempErrors = {};
     if(!form.fullName) tempErrors.fullName = "Required";
     if(!form.email) tempErrors.email = "Required";
