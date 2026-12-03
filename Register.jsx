@@ -2,7 +2,6 @@ import React, { useState } from 'react';
 import './Register.css';
 
 function Register({ onRegister, goToLogin }) {
-  
   const [form, setForm] = useState({ fullName: '', email: '', mobile: '', password: '', confirmPassword: '', address: '' });
   const [errors, setErrors] = useState({});
 
