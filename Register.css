@@ -7,6 +7,7 @@
   background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 100%);
   padding: 20px;
 }
+
 .app-name { font-size: 36px; font-weight: bold; color: #d32f2f; margin-bottom: 20px; }
 .auth-box {
   background: white;
